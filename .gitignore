@@ -1,0 +1,7 @@
+# Godot
+.godot/
+*.tmp
+
+# Builds and test output
+build/
+shots/
